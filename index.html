@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SudokuX | Smart Sudoku Solver</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <header>
+            <div class="logo">
+                <div class="logo-icon">9×9</div>
+                <div>
+                    <h1>Sudoku<span>X</span></h1>
+                    <p>SMART PUZZLE SOLVER</p>
+                </div>
+            </div>
+            <div class="status">
+                <span class="status-dot"></span>
+                Ready to solve
+            </div>
+        </header>
+
+        <main>
+            <section class="intro">
+                <p class="eyebrow">PUZZLE SOLVING MADE SIMPLE</p>
+                <h2>Challenge your <span>mind.</span><br>Find the solution.</h2>
+                <p class="description">
+                    Enter your Sudoku puzzle and let SudokuX solve it
+                    using an intelligent backtracking algorithm.
+                </p>
+            </section>
+
+            <section class="workspace">
+
+                <div class="board-section">
+                    <div class="section-heading">
+                        <div>
+                            <h3>Sudoku Board</h3>
+                            <p>Fill in the empty cells</p>
+                        </div>
+                        <span class="board-label">9 × 9 GRID</span>
+                    </div>
+
+                    <div id="sudoku-board" class="sudoku-board"></div>
+
+                    <div class="board-actions">
+                        <button id="sample-btn" class="secondary-btn">
+                            Load Sample
+                        </button>
+                        <button id="clear-btn" class="secondary-btn">
+                            Clear
+                        </button>
+                        <button id="reset-btn" class="secondary-btn">
+                            Reset
+                        </button>
+                    </div>
+                </div>
+
+                <aside class="control-panel">
+                    <div class="panel-heading">
+                        <h3>Controls</h3>
+                        <p>Manage your puzzle</p>
+                    </div>
+
+                    <div class="number-pad">
+                        <p class="control-label">SELECT A NUMBER</p>
+                        <div id="number-pad"></div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button id="solve-btn" class="solve-btn">
+                            <span>✦</span> Solve Puzzle
+                        </button>
+                        <button id="validate-btn" class="validate-btn">
+                            Validate Puzzle
+                        </button>
+                    </div>
+
+                    <div id="message" class="message">
+                        Your puzzle is ready. Start by entering numbers.
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">✧</div>
+                        <div>
+                            <h4>Smart Algorithm</h4>
+                            <p>Powered by recursive backtracking to find a valid solution.</p>
+                        </div>
+                    </div>
+                </aside>
+
+            </section>
+
+            <footer>
+                <p>SudokuX · Built with HTML, CSS & JavaScript</p>
+                <p>Think logically. Solve brilliantly.</p>
+            </footer>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
